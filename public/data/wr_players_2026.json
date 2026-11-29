@@ -2,7 +2,7 @@
   "season": 2026,
   "source": "nflverse play-by-play + players registry",
   "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "updated_at": "2026-11-28T18:17:24.606862+00:00",
+  "updated_at": "2026-11-29T18:44:09.516037+00:00",
   "player_count": 214,
   "players": [
     {
@@ -869,7 +869,7 @@
       "yards_per_target": 8.223880597014926,
       "catch_rate": 0.6268656716417911,
       "target_share": 0.1700507614213198,
-      "epa_per_target": 0.12183541181472989,
+      "epa_per_target": 0.12183541181472983,
       "success_rate": 0.5223880597014925,
       "explosive_receptions": 7,
       "longest_reception": 50.0,

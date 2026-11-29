@@ -6,7 +6,7 @@
     "time_to_throw": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz"
   },
   "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "updated_at": "2026-11-28T18:17:27.442130+00:00",
+  "updated_at": "2026-11-29T18:44:12.224719+00:00",
   "player_count": 29,
   "players": [
     {
@@ -1167,8 +1167,8 @@
       "dropbacks": 411,
       "sacks_taken": 23,
       "sack_rate": 0.05596107055961071,
-      "epa_per_dropback": -0.05273484313225746,
-      "pass_epa_per_attempt": -0.05273484313225746,
+      "epa_per_dropback": -0.05273484313225745,
+      "pass_epa_per_attempt": -0.05273484313225745,
       "success_rate": 0.43795620437956206,
       "cpoe": -0.07889159917831536,
       "air_yards_total": 2848.0,
@@ -1329,8 +1329,8 @@
       "dropbacks": 381,
       "sacks_taken": 15,
       "sack_rate": 0.03937007874015748,
-      "epa_per_dropback": -0.03157102658061941,
-      "pass_epa_per_attempt": -0.03157102658061941,
+      "epa_per_dropback": -0.031571026580619416,
+      "pass_epa_per_attempt": -0.031571026580619416,
       "success_rate": 0.3753280839895013,
       "cpoe": -3.003440608250772,
       "air_yards_total": 2212.0,
