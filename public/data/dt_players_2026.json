@@ -5,7 +5,7 @@
   "snap_counts_url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
   "espn_win_rates_source_url": "https://nfllines.com/defensive-line-ratings/players/",
   "espn_win_rates_through_week": 10,
-  "updated_at": "2026-12-05T18:48:53.587828+00:00",
+  "updated_at": "2026-12-06T18:46:34.808483+00:00",
   "player_count": 167,
   "players": [
     {
@@ -68,7 +68,7 @@
       "defensive_snaps_rank": 1,
       "defensive_snap_share_rank": 43,
       "combined_tackles_rank": 2,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 75,
       "forced_fumbles_rank": 3
     },
@@ -254,7 +254,7 @@
       "defensive_snaps_rank": 4,
       "defensive_snap_share_rank": 10,
       "combined_tackles_rank": 12,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 79,
       "forced_fumbles_rank": 23
     },
@@ -315,7 +315,7 @@
       "defensive_snaps_rank": 5,
       "defensive_snap_share_rank": 68,
       "combined_tackles_rank": 3,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 78,
       "forced_fumbles_rank": 23
     },
@@ -443,7 +443,7 @@
       "defensive_snaps_rank": 7,
       "defensive_snap_share_rank": 20,
       "combined_tackles_rank": 1,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 62,
       "forced_fumbles_rank": 1
     },
@@ -754,7 +754,7 @@
       "defensive_snaps_rank": 12,
       "defensive_snap_share_rank": 12,
       "combined_tackles_rank": 18,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 85,
       "forced_fumbles_rank": 23
     },
@@ -815,7 +815,7 @@
       "defensive_snaps_rank": 12,
       "defensive_snap_share_rank": 7,
       "combined_tackles_rank": 15,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 92,
       "forced_fumbles_rank": 23
     },
@@ -1004,7 +1004,7 @@
       "defensive_snaps_rank": 16,
       "defensive_snap_share_rank": 18,
       "combined_tackles_rank": 9,
-      "missed_tackles_rank": 140,
+      "missed_tackles_rank": 141,
       "missed_tackle_rate_rank": 104,
       "forced_fumbles_rank": 3
     },
@@ -1068,7 +1068,7 @@
       "defensive_snaps_rank": 17,
       "defensive_snap_share_rank": 5,
       "combined_tackles_rank": 33,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 91,
       "forced_fumbles_rank": 23
     },
@@ -1129,7 +1129,7 @@
       "defensive_snaps_rank": 18,
       "defensive_snap_share_rank": 30,
       "combined_tackles_rank": 67,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
     },
@@ -1190,7 +1190,7 @@
       "defensive_snaps_rank": 18,
       "defensive_snap_share_rank": 13,
       "combined_tackles_rank": 9,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 74,
       "forced_fumbles_rank": 23
     },
@@ -1379,7 +1379,7 @@
       "defensive_snaps_rank": 22,
       "defensive_snap_share_rank": 22,
       "combined_tackles_rank": 9,
-      "missed_tackles_rank": 143,
+      "missed_tackles_rank": 144,
       "missed_tackle_rate_rank": 117,
       "forced_fumbles_rank": 3
     },
@@ -1504,7 +1504,7 @@
       "defensive_snaps_rank": 24,
       "defensive_snap_share_rank": 24,
       "combined_tackles_rank": 6,
-      "missed_tackles_rank": 140,
+      "missed_tackles_rank": 141,
       "missed_tackle_rate_rank": 101,
       "forced_fumbles_rank": 23
     },
@@ -1882,7 +1882,7 @@
       "defensive_snaps_rank": 30,
       "defensive_snap_share_rank": 17,
       "combined_tackles_rank": 53,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 125,
       "forced_fumbles_rank": 23
     },
@@ -1943,7 +1943,7 @@
       "defensive_snaps_rank": 31,
       "defensive_snap_share_rank": 29,
       "combined_tackles_rank": 21,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 104,
       "forced_fumbles_rank": 23
     },
@@ -2068,7 +2068,7 @@
       "defensive_snaps_rank": 33,
       "defensive_snap_share_rank": 89,
       "combined_tackles_rank": 12,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 79,
       "forced_fumbles_rank": 23
     },
@@ -2132,7 +2132,7 @@
       "defensive_snaps_rank": 34,
       "defensive_snap_share_rank": 28,
       "combined_tackles_rank": 15,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 102,
       "forced_fumbles_rank": 23
     },
@@ -2193,7 +2193,7 @@
       "defensive_snaps_rank": 35,
       "defensive_snap_share_rank": 47,
       "combined_tackles_rank": 50,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 3
     },
@@ -2315,7 +2315,7 @@
       "defensive_snaps_rank": 36,
       "defensive_snap_share_rank": 45,
       "combined_tackles_rank": 27,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 87,
       "forced_fumbles_rank": 23
     },
@@ -2559,7 +2559,7 @@
       "defensive_snaps_rank": 40,
       "defensive_snap_share_rank": 41,
       "combined_tackles_rank": 63,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 3
     },
@@ -2619,7 +2619,7 @@
       "negative_plays_forced_rate_rank": 114,
       "defensive_snaps_rank": 42,
       "defensive_snap_share_rank": 51,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -2684,7 +2684,7 @@
       "defensive_snaps_rank": 43,
       "defensive_snap_share_rank": 36,
       "combined_tackles_rank": 25,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 99,
       "forced_fumbles_rank": 23
     },
@@ -2988,9 +2988,9 @@
       "negative_plays_forced_rate_rank": 113,
       "defensive_snaps_rank": 48,
       "defensive_snap_share_rank": 60,
-      "combined_tackles_rank": 112,
-      "missed_tackles_rank": 124,
-      "missed_tackle_rate_rank": 136,
+      "combined_tackles_rank": 113,
+      "missed_tackles_rank": 125,
+      "missed_tackle_rate_rank": 137,
       "forced_fumbles_rank": 23
     },
     {
@@ -3050,7 +3050,7 @@
       "defensive_snaps_rank": 49,
       "defensive_snap_share_rank": 37,
       "combined_tackles_rank": 37,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 93,
       "forced_fumbles_rank": 23
     },
@@ -3111,7 +3111,7 @@
       "defensive_snaps_rank": 50,
       "defensive_snap_share_rank": 39,
       "combined_tackles_rank": 21,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 97,
       "forced_fumbles_rank": 23
     },
@@ -3172,7 +3172,7 @@
       "defensive_snaps_rank": 51,
       "defensive_snap_share_rank": 46,
       "combined_tackles_rank": 37,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 107,
       "forced_fumbles_rank": 23
     },
@@ -3236,7 +3236,7 @@
       "defensive_snaps_rank": 52,
       "defensive_snap_share_rank": 54,
       "combined_tackles_rank": 33,
-      "missed_tackles_rank": 140,
+      "missed_tackles_rank": 141,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 3
     },
@@ -3480,7 +3480,7 @@
       "defensive_snaps_rank": 56,
       "defensive_snap_share_rank": 52,
       "combined_tackles_rank": 47,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 98,
       "forced_fumbles_rank": 23
     },
@@ -3541,7 +3541,7 @@
       "defensive_snaps_rank": 56,
       "defensive_snap_share_rank": 63,
       "combined_tackles_rank": 53,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 102,
       "forced_fumbles_rank": 23
     },
@@ -3787,7 +3787,7 @@
       "negative_plays_forced_rate_rank": 56,
       "defensive_snaps_rank": 61,
       "defensive_snap_share_rank": 49,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -3848,7 +3848,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 61,
       "defensive_snap_share_rank": 66,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -3910,7 +3910,7 @@
       "defensive_snaps_rank": 63,
       "defensive_snap_share_rank": 59,
       "combined_tackles_rank": 37,
-      "missed_tackles_rank": 124,
+      "missed_tackles_rank": 125,
       "missed_tackle_rate_rank": 107,
       "forced_fumbles_rank": 3
     },
@@ -4035,7 +4035,7 @@
       "defensive_snaps_rank": 65,
       "defensive_snap_share_rank": 58,
       "combined_tackles_rank": 63,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 127,
       "forced_fumbles_rank": 23
     },
@@ -4096,7 +4096,7 @@
       "defensive_snaps_rank": 66,
       "defensive_snap_share_rank": 67,
       "combined_tackles_rank": 67,
-      "missed_tackles_rank": 133,
+      "missed_tackles_rank": 134,
       "missed_tackle_rate_rank": 128,
       "forced_fumbles_rank": 23
     },
@@ -4339,7 +4339,7 @@
       "negative_plays_forced_rate_rank": 44,
       "defensive_snaps_rank": 70,
       "defensive_snap_share_rank": 62,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -4464,7 +4464,7 @@
       "negative_plays_forced_rate_rank": 77,
       "defensive_snaps_rank": 72,
       "defensive_snap_share_rank": 72,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -4877,7 +4877,7 @@
       "negative_plays_forced_rate_rank": 64,
       "defensive_snaps_rank": 79,
       "defensive_snap_share_rank": 81,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -4999,7 +4999,7 @@
       "negative_plays_forced_rate_rank": 64,
       "defensive_snaps_rank": 79,
       "defensive_snap_share_rank": 80,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -5121,8 +5121,8 @@
       "negative_plays_forced_rate_rank": 61,
       "defensive_snaps_rank": 83,
       "defensive_snap_share_rank": 78,
-      "combined_tackles_rank": 102,
-      "missed_tackles_rank": 106,
+      "combined_tackles_rank": 103,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 133,
       "forced_fumbles_rank": 23
     },
@@ -5182,7 +5182,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 84,
       "defensive_snap_share_rank": 77,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -5243,7 +5243,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 85,
       "defensive_snap_share_rank": 88,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -5304,7 +5304,7 @@
       "negative_plays_forced_rate_rank": 102,
       "defensive_snaps_rank": 86,
       "defensive_snap_share_rank": 97,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -5365,8 +5365,8 @@
       "negative_plays_forced_rate_rank": 26,
       "defensive_snaps_rank": 87,
       "defensive_snap_share_rank": 82,
-      "combined_tackles_rank": 87,
-      "missed_tackles_rank": 106,
+      "combined_tackles_rank": 88,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 128,
       "forced_fumbles_rank": 23
     },
@@ -5548,7 +5548,7 @@
       "negative_plays_forced_rate_rank": 49,
       "defensive_snaps_rank": 90,
       "defensive_snap_share_rank": 105,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 3
@@ -5670,8 +5670,8 @@
       "negative_plays_forced_rate_rank": 95,
       "defensive_snaps_rank": 91,
       "defensive_snap_share_rank": 84,
-      "combined_tackles_rank": 112,
-      "missed_tackles_rank": 106,
+      "combined_tackles_rank": 113,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 134,
       "forced_fumbles_rank": 23
     },
@@ -5791,9 +5791,9 @@
       "negative_plays_forced_rate_rank": 94,
       "defensive_snaps_rank": 94,
       "defensive_snap_share_rank": 87,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 57,
-      "missed_tackle_rate_rank": 137,
+      "missed_tackle_rate_rank": 138,
       "forced_fumbles_rank": 23
     },
     {
@@ -5913,8 +5913,8 @@
       "negative_plays_forced_rate_rank": 91,
       "defensive_snaps_rank": 96,
       "defensive_snap_share_rank": 100,
-      "combined_tackles_rank": 87,
-      "missed_tackles_rank": 106,
+      "combined_tackles_rank": 88,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 128,
       "forced_fumbles_rank": 23
     },
@@ -5974,7 +5974,7 @@
       "negative_plays_forced_rate_rank": 22,
       "defensive_snaps_rank": 97,
       "defensive_snap_share_rank": 95,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6035,7 +6035,7 @@
       "negative_plays_forced_rate_rank": 19,
       "defensive_snaps_rank": 98,
       "defensive_snap_share_rank": 93,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6096,7 +6096,7 @@
       "negative_plays_forced_rate_rank": 90,
       "defensive_snaps_rank": 98,
       "defensive_snap_share_rank": 103,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
@@ -6157,7 +6157,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 100,
       "defensive_snap_share_rank": 96,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6218,7 +6218,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 100,
       "defensive_snap_share_rank": 99,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6279,7 +6279,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 102,
       "defensive_snap_share_rank": 106,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 23
@@ -6340,7 +6340,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 103,
       "defensive_snap_share_rank": 94,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6461,7 +6461,7 @@
       "negative_plays_forced_rate_rank": 89,
       "defensive_snaps_rank": 105,
       "defensive_snap_share_rank": 98,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 128,
       "forced_fumbles_rank": 23
@@ -6522,7 +6522,7 @@
       "negative_plays_forced_rate_rank": 85,
       "defensive_snaps_rank": 106,
       "defensive_snap_share_rank": 101,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
@@ -6583,7 +6583,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 106,
       "defensive_snap_share_rank": 102,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6644,7 +6644,7 @@
       "defensive_snaps_rank": 106,
       "defensive_snap_share_rank": 109,
       "combined_tackles_rank": 84,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 126,
       "forced_fumbles_rank": 3
     },
@@ -6765,7 +6765,7 @@
       "negative_plays_forced_rate_rank": 83,
       "defensive_snaps_rank": 110,
       "defensive_snap_share_rank": 107,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6826,7 +6826,7 @@
       "negative_plays_forced_rate_rank": 14,
       "defensive_snaps_rank": 110,
       "defensive_snap_share_rank": 104,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6887,7 +6887,7 @@
       "negative_plays_forced_rate_rank": 31,
       "defensive_snaps_rank": 112,
       "defensive_snap_share_rank": 114,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -6994,7 +6994,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 114,
       "defensive_snap_share_rank": 111,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 23
@@ -7054,7 +7054,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 115,
       "defensive_snap_share_rank": 112,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
@@ -7114,7 +7114,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 116,
       "defensive_snap_share_rank": 113,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7222,7 +7222,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 118,
       "defensive_snap_share_rank": 118,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7283,7 +7283,7 @@
       "negative_plays_forced_rate_rank": 69,
       "defensive_snaps_rank": 119,
       "defensive_snap_share_rank": 122,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7343,7 +7343,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 120,
       "defensive_snap_share_rank": 117,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7404,7 +7404,7 @@
       "negative_plays_forced_rate_rank": 64,
       "defensive_snaps_rank": 120,
       "defensive_snap_share_rank": 138,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7465,7 +7465,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 122,
       "defensive_snap_share_rank": 121,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7526,7 +7526,7 @@
       "negative_plays_forced_rate_rank": 57,
       "defensive_snaps_rank": 123,
       "defensive_snap_share_rank": 125,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7534,30 +7534,30 @@
     {
       "player_id": "00-0041358",
       "player_name": "Bryson Eason",
-      "team": "",
+      "team": "KC",
       "roster_position": "DT",
       "interior_technique_01": false,
       "defensive_snaps": 95,
       "defensive_snap_share": 0.10191651432793519,
       "games_played": 10,
-      "sacks": null,
-      "pressures": null,
-      "qb_hits": null,
-      "hurries": null,
-      "sacks_per_game": null,
-      "pressures_per_game": null,
-      "qb_hits_per_game": null,
-      "hurries_per_game": null,
-      "qb_hits_per_100_def_snaps": null,
-      "hurries_per_100_def_snaps": null,
+      "sacks": 0.0,
+      "pressures": 0.0,
+      "qb_hits": 0.0,
+      "hurries": 0.0,
+      "sacks_per_game": 0.0,
+      "pressures_per_game": 0.0,
+      "qb_hits_per_game": 0.0,
+      "hurries_per_game": 0.0,
+      "qb_hits_per_100_def_snaps": 0.0,
+      "hurries_per_100_def_snaps": 0.0,
       "pressure_to_sack_rate": null,
       "tfls_per_100_def_snaps": 0.0,
       "tfls": 0,
       "forced_fumbles": 0,
-      "combined_tackles": null,
+      "combined_tackles": 1.0,
       "solo_tackles": null,
-      "missed_tackles": null,
-      "missed_tackle_rate": null,
+      "missed_tackles": 1.0,
+      "missed_tackle_rate": 0.5,
       "pass_rush_snaps": null,
       "sack_rate": null,
       "pressure_rate": null,
@@ -7571,11 +7571,24 @@
       "double_team_rate": null,
       "negative_plays_forced": 0,
       "negative_plays_forced_rate": 0.0,
+      "sacks_rank": 92,
+      "pressures_rank": 131,
+      "qb_hits_rank": 98,
+      "hurries_rank": 94,
+      "sacks_per_game_rank": 92,
+      "pressures_per_game_rank": 131,
+      "qb_hits_per_game_rank": 98,
+      "hurries_per_game_rank": 94,
+      "qb_hits_per_100_def_snaps_rank": 98,
+      "hurries_per_100_def_snaps_rank": 94,
       "tfls_per_100_def_snaps_rank": 107,
       "tfls_rank": 108,
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 124,
       "defensive_snap_share_rank": 131,
+      "combined_tackles_rank": 127,
+      "missed_tackles_rank": 57,
+      "missed_tackle_rate_rank": 134,
       "forced_fumbles_rank": 23
     },
     {
@@ -7634,9 +7647,9 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 125,
       "defensive_snap_share_rank": 120,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 57,
-      "missed_tackle_rate_rank": 137,
+      "missed_tackle_rate_rank": 138,
       "forced_fumbles_rank": 23
     },
     {
@@ -7695,7 +7708,7 @@
       "negative_plays_forced_rate_rank": 47,
       "defensive_snaps_rank": 126,
       "defensive_snap_share_rank": 119,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 23
@@ -7803,7 +7816,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 128,
       "defensive_snap_share_rank": 144,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -7865,7 +7878,7 @@
       "defensive_snaps_rank": 128,
       "defensive_snap_share_rank": 124,
       "combined_tackles_rank": 67,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
     },
@@ -7925,7 +7938,7 @@
       "negative_plays_forced_rate_rank": 11,
       "defensive_snaps_rank": 128,
       "defensive_snap_share_rank": 128,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -8033,7 +8046,7 @@
       "negative_plays_forced_rate_rank": 42,
       "defensive_snaps_rank": 132,
       "defensive_snap_share_rank": 130,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -8095,7 +8108,7 @@
       "defensive_snaps_rank": 132,
       "defensive_snap_share_rank": 129,
       "combined_tackles_rank": 67,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
     },
@@ -8217,7 +8230,7 @@
       "defensive_snaps_rank": 135,
       "defensive_snap_share_rank": 133,
       "combined_tackles_rank": 75,
-      "missed_tackles_rank": 106,
+      "missed_tackles_rank": 107,
       "missed_tackle_rate_rank": 118,
       "forced_fumbles_rank": 23
     },
@@ -8276,7 +8289,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 136,
       "defensive_snap_share_rank": 134,
-      "combined_tackles_rank": 102,
+      "combined_tackles_rank": 103,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 119,
       "forced_fumbles_rank": 3
@@ -8337,7 +8350,7 @@
       "negative_plays_forced_rate_rank": 30,
       "defensive_snaps_rank": 137,
       "defensive_snap_share_rank": 132,
-      "combined_tackles_rank": 87,
+      "combined_tackles_rank": 88,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 109,
       "forced_fumbles_rank": 23
@@ -8397,7 +8410,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 138,
       "defensive_snap_share_rank": 135,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 134,
       "forced_fumbles_rank": 23
@@ -8425,7 +8438,7 @@
       "tfls_per_100_def_snaps": 0.0,
       "tfls": 0,
       "forced_fumbles": 0,
-      "combined_tackles": 1.0,
+      "combined_tackles": 5.0,
       "solo_tackles": null,
       "missed_tackles": 0.0,
       "missed_tackle_rate": 0.0,
@@ -8457,7 +8470,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 139,
       "defensive_snap_share_rank": 140,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 84,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -8672,7 +8685,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 143,
       "defensive_snap_share_rank": 147,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 57,
       "missed_tackle_rate_rank": 128,
       "forced_fumbles_rank": 23
@@ -8733,7 +8746,7 @@
       "negative_plays_forced_rate_rank": 13,
       "defensive_snaps_rank": 143,
       "defensive_snap_share_rank": 141,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -8794,7 +8807,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 143,
       "defensive_snap_share_rank": 143,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 1,
       "forced_fumbles_rank": 23
     },
@@ -8854,7 +8867,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 146,
       "defensive_snap_share_rank": 145,
-      "combined_tackles_rank": 112,
+      "combined_tackles_rank": 113,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -8915,7 +8928,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 147,
       "defensive_snap_share_rank": 146,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 1,
       "forced_fumbles_rank": 23
     },
@@ -9163,7 +9176,7 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 152,
       "defensive_snap_share_rank": 152,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 1,
       "forced_fumbles_rank": 23
     },
@@ -9269,9 +9282,9 @@
       "negative_plays_forced_rate_rank": 117,
       "defensive_snaps_rank": 154,
       "defensive_snap_share_rank": 154,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 57,
-      "missed_tackle_rate_rank": 137,
+      "missed_tackle_rate_rank": 138,
       "forced_fumbles_rank": 23
     },
     {
@@ -9565,7 +9578,7 @@
       "negative_plays_forced_rate_rank": 1,
       "defensive_snaps_rank": 160,
       "defensive_snap_share_rank": 161,
-      "combined_tackles_rank": 126,
+      "combined_tackles_rank": 127,
       "missed_tackles_rank": 1,
       "missed_tackle_rate_rank": 1,
       "forced_fumbles_rank": 23
@@ -9895,9 +9908,9 @@
       "hurries_rank": 94,
       "tfls_rank": 108,
       "defensive_snaps_rank": 166,
-      "combined_tackles_rank": 137,
+      "combined_tackles_rank": 138,
       "missed_tackles_rank": 57,
-      "missed_tackle_rate_rank": 137,
+      "missed_tackle_rate_rank": 138,
       "forced_fumbles_rank": 23
     }
   ],
