@@ -2,7 +2,7 @@
   "season": 2026,
   "source": "nflverse play-by-play",
   "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "updated_at": "2026-12-12T03:24:53.553277+00:00",
+  "updated_at": "2026-12-13T02:02:30.377050+00:00",
   "team_count": 32,
   "plays_loaded": 33773,
   "data": [

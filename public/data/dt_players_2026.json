@@ -5,7 +5,7 @@
   "snap_counts_url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
   "espn_win_rates_source_url": "https://nfllines.com/defensive-line-ratings/players/",
   "espn_win_rates_through_week": 10,
-  "updated_at": "2026-12-12T03:25:14.683014+00:00",
+  "updated_at": "2026-12-13T02:02:54.563281+00:00",
   "player_count": 167,
   "players": [
     {

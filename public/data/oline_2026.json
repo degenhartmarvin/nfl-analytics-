@@ -2,7 +2,7 @@
   "season": 2026,
   "source": "nflverse play-by-play; pressures = sacks + QB hits (proxy)",
   "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "updated_at": "2026-12-12T03:25:05.138460+00:00",
+  "updated_at": "2026-12-13T02:02:43.167478+00:00",
   "team_count": 32,
   "plays_loaded": 33773,
   "data": [
@@ -148,7 +148,7 @@
       "negative_plays_allowed_rank": 12,
       "negative_play_rate_rank": 13,
       "rush_yards_before_contact_rank": 12,
-      "yards_before_contact_per_carry_rank": 14
+      "yards_before_contact_per_carry_rank": 13
     },
     {
       "team": "BUF",
@@ -292,7 +292,7 @@
       "negative_plays_allowed_rank": 16,
       "negative_play_rate_rank": 16,
       "rush_yards_before_contact_rank": 5,
-      "yards_before_contact_per_carry_rank": 13
+      "yards_before_contact_per_carry_rank": 12
     },
     {
       "team": "CIN",
@@ -388,7 +388,7 @@
       "negative_plays_allowed_rank": 31,
       "negative_play_rate_rank": 29,
       "rush_yards_before_contact_rank": 19,
-      "yards_before_contact_per_carry_rank": 16
+      "yards_before_contact_per_carry_rank": 15
     },
     {
       "team": "DAL",
@@ -436,7 +436,7 @@
       "negative_plays_allowed_rank": 6,
       "negative_play_rate_rank": 3,
       "rush_yards_before_contact_rank": 7,
-      "yards_before_contact_per_carry_rank": 10
+      "yards_before_contact_per_carry_rank": 9
     },
     {
       "team": "DEN",
@@ -532,7 +532,7 @@
       "negative_plays_allowed_rank": 16,
       "negative_play_rate_rank": 18,
       "rush_yards_before_contact_rank": 8,
-      "yards_before_contact_per_carry_rank": 9
+      "yards_before_contact_per_carry_rank": 8
     },
     {
       "team": "GB",
@@ -676,7 +676,7 @@
       "negative_plays_allowed_rank": 19,
       "negative_play_rate_rank": 20,
       "rush_yards_before_contact_rank": 14,
-      "yards_before_contact_per_carry_rank": 17
+      "yards_before_contact_per_carry_rank": 16
     },
     {
       "team": "JAX",
@@ -772,7 +772,7 @@
       "negative_plays_allowed_rank": 1,
       "negative_play_rate_rank": 1,
       "rush_yards_before_contact_rank": 13,
-      "yards_before_contact_per_carry_rank": 8
+      "yards_before_contact_per_carry_rank": 7
     },
     {
       "team": "LA",
@@ -964,7 +964,7 @@
       "negative_plays_allowed_rank": 28,
       "negative_play_rate_rank": 31,
       "rush_yards_before_contact_rank": 17,
-      "yards_before_contact_per_carry_rank": 11
+      "yards_before_contact_per_carry_rank": 10
     },
     {
       "team": "MIN",
@@ -982,8 +982,8 @@
       "tfl_rate": 0.06748466257668712,
       "negative_plays_allowed": 54,
       "negative_play_rate": 0.06775407779171895,
-      "rush_yards_before_contact": 914.0,
-      "yards_before_contact_per_carry": 2.803680981595092,
+      "rush_yards_before_contact": 864.0,
+      "yards_before_contact_per_carry": 2.6503067484662575,
       "run_success_rate": 0.41411042944785276,
       "stuff_rate": 0.16257668711656442,
       "explosive_run_rate": 0.11042944785276074,
@@ -1011,8 +1011,8 @@
       "tfl_rate_rank": 7,
       "negative_plays_allowed_rank": 14,
       "negative_play_rate_rank": 12,
-      "rush_yards_before_contact_rank": 10,
-      "yards_before_contact_per_carry_rank": 5
+      "rush_yards_before_contact_rank": 11,
+      "yards_before_contact_per_carry_rank": 11
     },
     {
       "team": "NE",
@@ -1030,8 +1030,8 @@
       "tfl_rate": 0.08430232558139535,
       "negative_plays_allowed": 65,
       "negative_play_rate": 0.08064516129032258,
-      "rush_yards_before_contact": 901.0,
-      "yards_before_contact_per_carry": 2.619186046511628,
+      "rush_yards_before_contact": 868.0,
+      "yards_before_contact_per_carry": 2.5232558139534884,
       "run_success_rate": 0.4331395348837209,
       "stuff_rate": 0.16279069767441862,
       "explosive_run_rate": 0.11627906976744186,
@@ -1059,8 +1059,8 @@
       "tfl_rate_rank": 17,
       "negative_plays_allowed_rank": 21,
       "negative_play_rate_rank": 21,
-      "rush_yards_before_contact_rank": 11,
-      "yards_before_contact_per_carry_rank": 12
+      "rush_yards_before_contact_rank": 10,
+      "yards_before_contact_per_carry_rank": 17
     },
     {
       "team": "NO",
@@ -1348,7 +1348,7 @@
       "negative_plays_allowed_rank": 25,
       "negative_play_rate_rank": 26,
       "rush_yards_before_contact_rank": 6,
-      "yards_before_contact_per_carry_rank": 7
+      "yards_before_contact_per_carry_rank": 6
     },
     {
       "team": "SF",
@@ -1444,7 +1444,7 @@
       "negative_plays_allowed_rank": 21,
       "negative_play_rate_rank": 22,
       "rush_yards_before_contact_rank": 3,
-      "yards_before_contact_per_carry_rank": 6
+      "yards_before_contact_per_carry_rank": 5
     },
     {
       "team": "TEN",
@@ -1492,7 +1492,7 @@
       "negative_plays_allowed_rank": 8,
       "negative_play_rate_rank": 10,
       "rush_yards_before_contact_rank": 18,
-      "yards_before_contact_per_carry_rank": 15
+      "yards_before_contact_per_carry_rank": 14
     },
     {
       "team": "WAS",
