@@ -2,7 +2,7 @@
   "season": 2026,
   "source": "nflverse play-by-play; pressures = sacks + QB hits (proxy)",
   "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "updated_at": "2026-12-18T16:16:44.533074+00:00",
+  "updated_at": "2026-12-19T15:30:21.704975+00:00",
   "team_count": 32,
   "plays_loaded": 36414,
   "data": [
@@ -27,7 +27,7 @@
       "run_success_rate": 0.43425076452599387,
       "stuff_rate": 0.1712538226299694,
       "explosive_run_rate": 0.07033639143730887,
-      "rush_epa_per_play": -0.01989422995885738,
+      "rush_epa_per_play": -0.019894229958857364,
       "rush_first_down_rate": 0.2415902140672783,
       "short_yardage_attempts": 34,
       "short_yardage_conversion_rate": 0.7941176470588235,
@@ -75,7 +75,7 @@
       "run_success_rate": 0.4391691394658754,
       "stuff_rate": 0.16913946587537093,
       "explosive_run_rate": 0.11869436201780416,
-      "rush_epa_per_play": 0.017652505247059747,
+      "rush_epa_per_play": 0.017652505247059757,
       "rush_first_down_rate": 0.28486646884273,
       "short_yardage_attempts": 27,
       "short_yardage_conversion_rate": 0.6296296296296297,
@@ -147,7 +147,7 @@
       "tfl_rate_rank": 14,
       "negative_plays_allowed_rank": 14,
       "negative_play_rate_rank": 16,
-      "rush_yards_before_contact_rank": 12,
+      "rush_yards_before_contact_rank": 11,
       "yards_before_contact_per_carry_rank": 8
     },
     {
@@ -171,7 +171,7 @@
       "run_success_rate": 0.5037593984962406,
       "stuff_rate": 0.12280701754385964,
       "explosive_run_rate": 0.14035087719298245,
-      "rush_epa_per_play": 0.10677233887469045,
+      "rush_epa_per_play": 0.10677233887469041,
       "rush_first_down_rate": 0.3308270676691729,
       "short_yardage_attempts": 36,
       "short_yardage_conversion_rate": 0.7222222222222222,
@@ -795,7 +795,7 @@
       "run_success_rate": 0.4932249322493225,
       "stuff_rate": 0.1111111111111111,
       "explosive_run_rate": 0.1002710027100271,
-      "rush_epa_per_play": 0.058293624862939805,
+      "rush_epa_per_play": 0.058293624862939826,
       "rush_first_down_rate": 0.2872628726287263,
       "short_yardage_attempts": 32,
       "short_yardage_conversion_rate": 0.8125,
@@ -820,7 +820,7 @@
       "negative_plays_allowed_rank": 6,
       "negative_play_rate_rank": 6,
       "rush_yards_before_contact_rank": 3,
-      "yards_before_contact_per_carry_rank": 4
+      "yards_before_contact_per_carry_rank": 3
     },
     {
       "team": "LAC",
@@ -838,12 +838,12 @@
       "tfl_rate": 0.09424083769633508,
       "negative_plays_allowed": 86,
       "negative_play_rate": 0.09587513935340022,
-      "rush_yards_before_contact": 932.0,
-      "yards_before_contact_per_carry": 2.43979057591623,
+      "rush_yards_before_contact": 899.0,
+      "yards_before_contact_per_carry": 2.3534031413612566,
       "run_success_rate": 0.41361256544502617,
       "stuff_rate": 0.18586387434554974,
       "explosive_run_rate": 0.112565445026178,
-      "rush_epa_per_play": -0.08314393488329662,
+      "rush_epa_per_play": -0.08314393488329663,
       "rush_first_down_rate": 0.21204188481675393,
       "short_yardage_attempts": 21,
       "short_yardage_conversion_rate": 0.6190476190476191,
@@ -867,8 +867,8 @@
       "tfl_rate_rank": 23,
       "negative_plays_allowed_rank": 32,
       "negative_play_rate_rank": 30,
-      "rush_yards_before_contact_rank": 10,
-      "yards_before_contact_per_carry_rank": 20
+      "rush_yards_before_contact_rank": 12,
+      "yards_before_contact_per_carry_rank": 22
     },
     {
       "team": "LV",
@@ -1156,7 +1156,7 @@
       "negative_plays_allowed_rank": 24,
       "negative_play_rate_rank": 24,
       "rush_yards_before_contact_rank": 21,
-      "yards_before_contact_per_carry_rank": 21
+      "yards_before_contact_per_carry_rank": 20
     },
     {
       "team": "NYJ",
@@ -1300,7 +1300,7 @@
       "negative_plays_allowed_rank": 16,
       "negative_play_rate_rank": 20,
       "rush_yards_before_contact_rank": 26,
-      "yards_before_contact_per_carry_rank": 22
+      "yards_before_contact_per_carry_rank": 21
     },
     {
       "team": "SEA",
@@ -1366,8 +1366,8 @@
       "tfl_rate": 0.0641025641025641,
       "negative_plays_allowed": 46,
       "negative_play_rate": 0.053927315357561546,
-      "rush_yards_before_contact": 1211.0,
-      "yards_before_contact_per_carry": 3.105128205128205,
+      "rush_yards_before_contact": 1164.0,
+      "yards_before_contact_per_carry": 2.9846153846153847,
       "run_success_rate": 0.48205128205128206,
       "stuff_rate": 0.14615384615384616,
       "explosive_run_rate": 0.14615384615384616,
@@ -1396,7 +1396,7 @@
       "negative_plays_allowed_rank": 5,
       "negative_play_rate_rank": 5,
       "rush_yards_before_contact_rank": 2,
-      "yards_before_contact_per_carry_rank": 3
+      "yards_before_contact_per_carry_rank": 4
     },
     {
       "team": "TB",
@@ -1467,7 +1467,7 @@
       "run_success_rate": 0.4878048780487805,
       "stuff_rate": 0.15853658536585366,
       "explosive_run_rate": 0.08536585365853659,
-      "rush_epa_per_play": 0.014747135067078738,
+      "rush_epa_per_play": 0.014747135067078742,
       "rush_first_down_rate": 0.27439024390243905,
       "short_yardage_attempts": 29,
       "short_yardage_conversion_rate": 0.7586206896551724,
